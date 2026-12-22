@@ -1,0 +1,15 @@
+{
+  "name": "node-backend-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/lessons/001-runtime/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node --enable-source-maps dist/lessons/001-runtime/server.js",
+    "runtime": "tsx src/lessons/001-runtime/runtime.ts",
+    "benchmark": "tsx src/lessons/001-runtime/benchmark.ts",
+    "thread-pool": "tsx src/lessons/001-runtime/thread-pool.ts"
+  }
+}
